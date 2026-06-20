@@ -1,0 +1,283 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="project31.customer.Site1" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>SPORTLUX | Elite Athletic Gear</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;700;900&family=Poppins:wght@200;400;600&display=swap" rel="stylesheet" />
+    
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+
+    <style>
+        /* --- DESIGN SYSTEM --- */
+        :root {
+            --accent: #00ff88; /* Cyber Neon Green */
+            --bg-dark: #050505;
+            --glass: rgba(15, 15, 15, 0.85);
+            --text-main: #ffffff;
+            --text-dim: #a0a0a0;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: var(--bg-dark); 
+            color: var(--text-main); 
+            overflow-x: hidden; 
+        }
+
+        /* --- MODERN HEADER --- */
+        .header-container {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .main-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 5%;
+            height: 90px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        /* Bold Branding */
+        .nav-logo { flex: 1; }
+        .logo-text {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 42px;
+            letter-spacing: 2px;
+            text-decoration: none;
+            color: #fff;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.4s;
+        }
+        .logo-text span { color: var(--accent); }
+        .logo-text:hover { transform: scale(1.02); }
+
+        /* Navigation Links */
+        .nav-menu-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a { 
+            text-decoration: none; 
+            color: var(--text-main); 
+            font-size: 11px; 
+            text-transform: uppercase; 
+            letter-spacing: 2px;
+            font-weight: 600;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px; left: 0;
+            width: 0; height: 2px;
+            background: var(--accent);
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover::after { width: 100%; }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Dropdown Styling */
+        .nav-item { position: relative; padding: 30px 0; }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%; right: 0;
+            background: #111;
+            min-width: 240px;
+            border: 1px solid #222;
+            padding: 15px 0;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+        }
+        .dropdown-content a {
+            padding: 12px 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 10px;
+            color: var(--text-dim);
+        }
+        .dropdown-content a i { color: var(--accent); font-size: 14px; width: 20px; }
+        .dropdown-content a:hover { background: #1a1a1a; color: #fff; }
+        .nav-item:hover .dropdown-content { display: block; animation: fadeIn 0.3s ease; }
+
+        /* Action Icons */
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+        .nav-actions a { color: #fff; text-decoration: none; font-size: 19px; transition: 0.3s; position: relative; }
+        .nav-actions a:hover { color: var(--accent); }
+        
+        .cart-badge {
+            position: absolute;
+            top: -10px; right: -12px;
+            background: var(--accent);
+            color: #000;
+            font-size: 9px;
+            font-weight: 900;
+            padding: 2px 6px;
+            border-radius: 2px;
+        }
+
+        /* Sub-Navigation (Categories) */
+        .sub-nav {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            padding: 15px 0;
+            background: rgba(255,255,255,0.02);
+            list-style: none;
+        }
+        .sub-nav a {
+            text-decoration: none;
+            color: var(--text-dim);
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: 0.3s;
+        }
+        .sub-nav a:hover { color: #fff; }
+
+        .main-content { min-height: 800px; padding: 40px 0; }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--bg-dark); }
+        ::-webkit-scrollbar-thumb { background: #333; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+        .btn-logout {
+            border: 1px solid rgba(255, 77, 77, 0.4);
+            padding: 8px 18px !important;
+            border-radius: 0px;
+            color: #ff4d4d !important;
+            font-size: 10px !important;
+        }
+        .btn-logout:hover {
+            background: #ff4d4d;
+            color: #fff !important;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        
+        <header class="header-container">
+            <nav class="main-nav">
+                <div class="nav-logo">
+                    <a href="home_cust2.aspx" class="logo-text">⚡ SPORT<span>LUX</span></a>
+                </div>
+
+                <div class="nav-menu-container">
+                    <ul class="nav-links">
+                        <li><a href="../customer/home_cust2.aspx">Home</a></li>
+                        <li><a href="viewcategory.aspx">Categories</a></li>
+                         <li><a href="../customer/Order_history.aspx">History</a></li>
+                        
+                        <li class="nav-item">
+                            <a href="#">My Accounts <i class="fa fa-chevron-down" style="font-size: 8px;"></i></a>
+                            <div class="dropdown-content">
+                                <a href="../customer/order.aspx"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+                                <a href="cancellation.aspx"><i class="fa-solid fa-box"></i> Active Orders</a>
+                                
+                               
+                            </div>
+                        </li>
+
+                         
+                        <li class="nav-item">
+                            <a href="#">Services <i class="fa fa-chevron-down" style="font-size: 8px;"></i></a>
+                            <div class="dropdown-content">
+                                <a href="cancellation.aspx"><i class="fa-solid fa-location-dot"></i> Cancellation</a>
+                                <a href="../customer/return.aspx"><i class="fa-solid fa-rotate-left"></i> Return</a>
+                                <a href="../customer/feedbackcust.aspx"><i class="fa-solid fa-comment-dots"></i> Feedback</a>
+                                <a href="complaints.aspx"><i class="fa-solid fa-headset"></i> Complaint Box</a>
+                              
+                            </div>
+                        </li>
+
+
+                        <li class="nav-item">
+                            <a href="#">Reports <i class="fa fa-chevron-down" style="font-size: 8px;"></i></a>
+                            <div class="dropdown-content">
+                                <a href="cancelreport.aspx"><i class="fa-solid fa-file-invoice"></i> Cancellation Reports</a>
+                               <a href="deliveryreportcust.aspx"><i class="fa-solid fa-box"></i> Delivered Orders</a>
+  
+                                <a href="orderrepcust.aspx"><i class="fa-solid fa-chart-line"></i> Order History</a>
+                               <a href="../customer/Payment_History.aspx"><i class="fa-solid fa-file-invoice-dollar"></i> Payment History</a>
+                               <a href="../customer/datewisecustrep.aspx"><i class="fa-solid fa-chart-line"></i> Datewise report</a>
+                            
+                              
+                            </div>
+                        </li>
+
+                        <li><a href="../customer/login.aspx" class="btn-logout">Logout</a></li>
+                    </ul>
+
+                    <div class="nav-actions">
+                        <a href="../customer/Profilecust.aspx" title="Member Profile"><i class="fa-regular fa-circle-user"></i></a>
+                        <a href="order.aspx" title="Basket">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            <span class="cart-badge">
+                                <asp:Label runat="server" ID="lblcount" Text="0"></asp:Label>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+
+        </header>
+
+        <div class="main-content">
+            <div style="max-width: 1600px; margin: 0 auto; padding: 0 5%;">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+        </div>
+
+        <footer style="padding: 80px 5% 40px; background: #000; border-top: 1px solid #111; text-align: center;">
+            <div style="font-family: 'Bebas Neue'; font-size: 30px; letter-spacing: 2px; margin-bottom: 20px;">
+                SPORT<span>LUX</span>
+            </div>
+            <p style="color: #444; font-size: 11px; letter-spacing: 2px; text-transform: uppercase;">
+                &copy; <%= DateTime.Now.Year %> SportLux International. Built for the Elite.
+            </p>
+        </footer>
+
+    </form>
+</body>
+</html>

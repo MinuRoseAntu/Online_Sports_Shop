@@ -1,0 +1,761 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props" Condition="Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{25CB7635-9453-4A03-8EEA-BAB801511C99}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>project31</RootNamespace>
+    <AssemblyName>project31</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+    <Use64BitIISExpress />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AdminCancelReport.aspx" />
+    <Content Include="AdminCustomization.aspx" />
+    <Content Include="AdminCustomizationReport.aspx" />
+    <Content Include="admindelivery_datewise.aspx" />
+    <Content Include="adminRefund.aspx" />
+    <Content Include="admin_dashboard.aspx" />
+    <Content Include="cat1.aspx" />
+    <Content Include="Complaintrepadmin.aspx" />
+    <Content Include="CustomerCustomizationReport.aspx" />
+    <Content Include="CustomerFeedReport.aspx" />
+    <Content Include="customerrep.aspx" />
+    <Content Include="customer\address.aspx" />
+    <Content Include="customer\cancellation.aspx" />
+    <Content Include="customer\cancelreport.aspx" />
+    <Content Include="customer\Catcust.aspx" />
+    <Content Include="customer\categorydatewise_report.aspx" />
+    <Content Include="customer\complaints.aspx" />
+    <Content Include="customer\Customization1.aspx" />
+    <Content Include="customer\customizationvalidation.aspx" />
+    <Content Include="customer\datewisecustrep.aspx" />
+    <Content Include="customer\DeliveredOrders.aspx" />
+    <Content Include="customer\deliveryrepcust.aspx" />
+    <Content Include="customer\deliveryreportcust.aspx" />
+    <Content Include="customer\feedback.aspx" />
+    <Content Include="customer\feedbackcust.aspx" />
+    <Content Include="customer\Feedbackreapeater_cust.aspx" />
+    <Content Include="customer\forgotpassword.aspx" />
+    <Content Include="customer\Homecust.aspx" />
+    <Content Include="customer\home_cust2.aspx" />
+    <Content Include="customer\login.aspx" />
+    <Content Include="customer\order.aspx" />
+    <Content Include="customer\orderrepcust.aspx" />
+    <Content Include="customer\Order_history.aspx" />
+    <Content Include="customer\payment.aspx" />
+    <Content Include="customer\paymentsuccess.aspx" />
+    <Content Include="customer\Payment_History.aspx" />
+    <Content Include="customer\prodatewise_report.aspx" />
+    <Content Include="customer\Profilecust.aspx" />
+    <Content Include="customer\registration.aspx" />
+    <Content Include="customer\registration.html" />
+    <Content Include="customer\retreason1.aspx" />
+    <Content Include="customer\return.aspx" />
+    <Content Include="customer\samplecustmer.aspx" />
+    <Content Include="customer\singleproduct.aspx" />
+    <Content Include="customer\style.css" />
+    <Content Include="customer\viewcategory.aspx" />
+    <Content Include="customer\viewproduct.aspx" />
+    <Content Include="customer\viewsubcategory.aspx" />
+    <Content Include="customizationrefund.aspx" />
+    <Content Include="damagedprot.aspx" />
+    <Content Include="datereportadmin.aspx" />
+    <Content Include="deliveryreport.aspx" />
+    <Content Include="feedreport.aspx" />
+    <Content Include="Homedash1.aspx" />
+    <Content Include="itemwisereport.aspx" />
+    <Content Include="login_admin.aspx" />
+    <Content Include="manageorderrep.aspx" />
+    <Content Include="ManageSize.aspx" />
+    <Content Include="orderadmin1.aspx" />
+    <Content Include="packages.config" />
+    <Content Include="Admin.Master" />
+    <Content Include="customer\Site1.Master" />
+    <Content Include="home.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Category.aspx" />
+    <Content Include="pincode.aspx" />
+    <Content Include="prodt3.aspx" />
+    <Content Include="product.aspx" />
+    <Content Include="receive.aspx" />
+    <Content Include="RecieveReport.aspx" />
+    <Content Include="refund.aspx" />
+    <Content Include="refundadmin.aspx" />
+    <Content Include="Reportdamaged.aspx" />
+    <Content Include="return&amp;cancelreportadmin.aspx" />
+    <Content Include="returnreasonreport.aspx" />
+    <Content Include="salesoveralladmin.aspx" />
+    <Content Include="shipping.aspx" />
+    <Content Include="shippingadmin_datewise.aspx" />
+    <Content Include="Size.aspx" />
+    <Content Include="style.css" />
+    <Content Include="subcat2.aspx" />
+    <Content Include="subcategory1.aspx" />
+    <Content Include="delivery.aspx" />
+    <Content Include="vieworder.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin.Master.cs">
+      <DependentUpon>Admin.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin.Master.designer.cs">
+      <DependentUpon>Admin.Master</DependentUpon>
+    </Compile>
+    <Compile Include="AdminCancelReport.aspx.cs">
+      <DependentUpon>AdminCancelReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminCancelReport.aspx.designer.cs">
+      <DependentUpon>AdminCancelReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminCustomization.aspx.cs">
+      <DependentUpon>AdminCustomization.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminCustomization.aspx.designer.cs">
+      <DependentUpon>AdminCustomization.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminCustomizationReport.aspx.cs">
+      <DependentUpon>AdminCustomizationReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminCustomizationReport.aspx.designer.cs">
+      <DependentUpon>AdminCustomizationReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admindelivery_datewise.aspx.cs">
+      <DependentUpon>admindelivery_datewise.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admindelivery_datewise.aspx.designer.cs">
+      <DependentUpon>admindelivery_datewise.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="adminRefund.aspx.cs">
+      <DependentUpon>adminRefund.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adminRefund.aspx.designer.cs">
+      <DependentUpon>adminRefund.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin_dashboard.aspx.cs">
+      <DependentUpon>admin_dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin_dashboard.aspx.designer.cs">
+      <DependentUpon>admin_dashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="cat1.aspx.cs">
+      <DependentUpon>cat1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="cat1.aspx.designer.cs">
+      <DependentUpon>cat1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Category.aspx.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Category.aspx.designer.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Complaintrepadmin.aspx.cs">
+      <DependentUpon>Complaintrepadmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Complaintrepadmin.aspx.designer.cs">
+      <DependentUpon>Complaintrepadmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Connection.cs" />
+    <Compile Include="CustomerCustomizationReport.aspx.cs">
+      <DependentUpon>CustomerCustomizationReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerCustomizationReport.aspx.designer.cs">
+      <DependentUpon>CustomerCustomizationReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerFeedReport.aspx.cs">
+      <DependentUpon>CustomerFeedReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerFeedReport.aspx.designer.cs">
+      <DependentUpon>CustomerFeedReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customerrep.aspx.cs">
+      <DependentUpon>customerrep.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customerrep.aspx.designer.cs">
+      <DependentUpon>customerrep.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\address.aspx.cs">
+      <DependentUpon>address.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\address.aspx.designer.cs">
+      <DependentUpon>address.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\cancellation.aspx.cs">
+      <DependentUpon>cancellation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\cancellation.aspx.designer.cs">
+      <DependentUpon>cancellation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\cancelreport.aspx.cs">
+      <DependentUpon>cancelreport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\cancelreport.aspx.designer.cs">
+      <DependentUpon>cancelreport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\Catcust.aspx.cs">
+      <DependentUpon>Catcust.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\Catcust.aspx.designer.cs">
+      <DependentUpon>Catcust.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\categorydatewise_report.aspx.cs">
+      <DependentUpon>categorydatewise_report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\categorydatewise_report.aspx.designer.cs">
+      <DependentUpon>categorydatewise_report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\complaints.aspx.cs">
+      <DependentUpon>complaints.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\complaints.aspx.designer.cs">
+      <DependentUpon>complaints.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\Customization1.aspx.cs">
+      <DependentUpon>Customization1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\Customization1.aspx.designer.cs">
+      <DependentUpon>Customization1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\customizationvalidation.aspx.cs">
+      <DependentUpon>customizationvalidation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\customizationvalidation.aspx.designer.cs">
+      <DependentUpon>customizationvalidation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\datewisecustrep.aspx.cs">
+      <DependentUpon>datewisecustrep.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\datewisecustrep.aspx.designer.cs">
+      <DependentUpon>datewisecustrep.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\DeliveredOrders.aspx.cs">
+      <DependentUpon>DeliveredOrders.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\DeliveredOrders.aspx.designer.cs">
+      <DependentUpon>DeliveredOrders.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\deliveryrepcust.aspx.cs">
+      <DependentUpon>deliveryrepcust.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\deliveryrepcust.aspx.designer.cs">
+      <DependentUpon>deliveryrepcust.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\deliveryreportcust.aspx.cs">
+      <DependentUpon>deliveryreportcust.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\deliveryreportcust.aspx.designer.cs">
+      <DependentUpon>deliveryreportcust.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\feedback.aspx.cs">
+      <DependentUpon>feedback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\feedback.aspx.designer.cs">
+      <DependentUpon>feedback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\feedbackcust.aspx.cs">
+      <DependentUpon>feedbackcust.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\feedbackcust.aspx.designer.cs">
+      <DependentUpon>feedbackcust.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\Feedbackreapeater_cust.aspx.cs">
+      <DependentUpon>Feedbackreapeater_cust.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\Feedbackreapeater_cust.aspx.designer.cs">
+      <DependentUpon>Feedbackreapeater_cust.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\forgotpassword.aspx.cs">
+      <DependentUpon>forgotpassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\forgotpassword.aspx.designer.cs">
+      <DependentUpon>forgotpassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\Homecust.aspx.cs">
+      <DependentUpon>Homecust.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\Homecust.aspx.designer.cs">
+      <DependentUpon>Homecust.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\home_cust2.aspx.cs">
+      <DependentUpon>home_cust2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\home_cust2.aspx.designer.cs">
+      <DependentUpon>home_cust2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\login.aspx.cs">
+      <DependentUpon>login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\login.aspx.designer.cs">
+      <DependentUpon>login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\order.aspx.cs">
+      <DependentUpon>order.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\order.aspx.designer.cs">
+      <DependentUpon>order.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\orderrepcust.aspx.cs">
+      <DependentUpon>orderrepcust.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\orderrepcust.aspx.designer.cs">
+      <DependentUpon>orderrepcust.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\Order_history.aspx.cs">
+      <DependentUpon>Order_history.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\Order_history.aspx.designer.cs">
+      <DependentUpon>Order_history.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\payment.aspx.cs">
+      <DependentUpon>payment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\payment.aspx.designer.cs">
+      <DependentUpon>payment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\paymentsuccess.aspx.cs">
+      <DependentUpon>paymentsuccess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\paymentsuccess.aspx.designer.cs">
+      <DependentUpon>paymentsuccess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\Payment_History.aspx.cs">
+      <DependentUpon>Payment_History.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\Payment_History.aspx.designer.cs">
+      <DependentUpon>Payment_History.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\prodatewise_report.aspx.cs">
+      <DependentUpon>prodatewise_report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\prodatewise_report.aspx.designer.cs">
+      <DependentUpon>prodatewise_report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\Profilecust.aspx.cs">
+      <DependentUpon>Profilecust.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\Profilecust.aspx.designer.cs">
+      <DependentUpon>Profilecust.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\registration.aspx.cs">
+      <DependentUpon>registration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\registration.aspx.designer.cs">
+      <DependentUpon>registration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\retreason1.aspx.cs">
+      <DependentUpon>retreason1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\retreason1.aspx.designer.cs">
+      <DependentUpon>retreason1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\return.aspx.cs">
+      <DependentUpon>return.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\return.aspx.designer.cs">
+      <DependentUpon>return.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\samplecustmer.aspx.cs">
+      <DependentUpon>samplecustmer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\samplecustmer.aspx.designer.cs">
+      <DependentUpon>samplecustmer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\singleproduct.aspx.cs">
+      <DependentUpon>singleproduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\singleproduct.aspx.designer.cs">
+      <DependentUpon>singleproduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\Site1.Master.cs">
+      <DependentUpon>Site1.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\Site1.Master.designer.cs">
+      <DependentUpon>Site1.Master</DependentUpon>
+    </Compile>
+    <Compile Include="customer\viewcategory.aspx.cs">
+      <DependentUpon>viewcategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\viewcategory.aspx.designer.cs">
+      <DependentUpon>viewcategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\viewproduct.aspx.cs">
+      <DependentUpon>viewproduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\viewproduct.aspx.designer.cs">
+      <DependentUpon>viewproduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customer\viewsubcategory.aspx.cs">
+      <DependentUpon>viewsubcategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customer\viewsubcategory.aspx.designer.cs">
+      <DependentUpon>viewsubcategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="customizationrefund.aspx.cs">
+      <DependentUpon>customizationrefund.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="customizationrefund.aspx.designer.cs">
+      <DependentUpon>customizationrefund.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="damagedprot.aspx.cs">
+      <DependentUpon>damagedprot.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="damagedprot.aspx.designer.cs">
+      <DependentUpon>damagedprot.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="datereportadmin.aspx.cs">
+      <DependentUpon>datereportadmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="datereportadmin.aspx.designer.cs">
+      <DependentUpon>datereportadmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="deliveryreport.aspx.cs">
+      <DependentUpon>deliveryreport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="deliveryreport.aspx.designer.cs">
+      <DependentUpon>deliveryreport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="feedreport.aspx.cs">
+      <DependentUpon>feedreport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="feedreport.aspx.designer.cs">
+      <DependentUpon>feedreport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="home.Master.cs">
+      <DependentUpon>home.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="home.Master.designer.cs">
+      <DependentUpon>home.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Homedash1.aspx.cs">
+      <DependentUpon>Homedash1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Homedash1.aspx.designer.cs">
+      <DependentUpon>Homedash1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="itemwisereport.aspx.cs">
+      <DependentUpon>itemwisereport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="itemwisereport.aspx.designer.cs">
+      <DependentUpon>itemwisereport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="login_admin.aspx.cs">
+      <DependentUpon>login_admin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="login_admin.aspx.designer.cs">
+      <DependentUpon>login_admin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="main.cs" />
+    <Compile Include="manageorderrep.aspx.cs">
+      <DependentUpon>manageorderrep.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="manageorderrep.aspx.designer.cs">
+      <DependentUpon>manageorderrep.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageSize.aspx.cs">
+      <DependentUpon>ManageSize.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageSize.aspx.designer.cs">
+      <DependentUpon>ManageSize.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="orderadmin1.aspx.cs">
+      <DependentUpon>orderadmin1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="orderadmin1.aspx.designer.cs">
+      <DependentUpon>orderadmin1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pincode.aspx.cs">
+      <DependentUpon>pincode.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pincode.aspx.designer.cs">
+      <DependentUpon>pincode.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="prodt3.aspx.cs">
+      <DependentUpon>prodt3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="prodt3.aspx.designer.cs">
+      <DependentUpon>prodt3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="product.aspx.cs">
+      <DependentUpon>product.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="product.aspx.designer.cs">
+      <DependentUpon>product.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="receive.aspx.cs">
+      <DependentUpon>receive.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="receive.aspx.designer.cs">
+      <DependentUpon>receive.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RecieveReport.aspx.cs">
+      <DependentUpon>RecieveReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RecieveReport.aspx.designer.cs">
+      <DependentUpon>RecieveReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="refund.aspx.cs">
+      <DependentUpon>refund.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="refund.aspx.designer.cs">
+      <DependentUpon>refund.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="refundadmin.aspx.cs">
+      <DependentUpon>refundadmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="refundadmin.aspx.designer.cs">
+      <DependentUpon>refundadmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportdamaged.aspx.cs">
+      <DependentUpon>Reportdamaged.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reportdamaged.aspx.designer.cs">
+      <DependentUpon>Reportdamaged.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="return&amp;cancelreportadmin.aspx.cs">
+      <DependentUpon>return&amp;cancelreportadmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="return&amp;cancelreportadmin.aspx.designer.cs">
+      <DependentUpon>return&amp;cancelreportadmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="returnreasonreport.aspx.cs">
+      <DependentUpon>returnreasonreport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="returnreasonreport.aspx.designer.cs">
+      <DependentUpon>returnreasonreport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="salesoveralladmin.aspx.cs">
+      <DependentUpon>salesoveralladmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="salesoveralladmin.aspx.designer.cs">
+      <DependentUpon>salesoveralladmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="shipping.aspx.cs">
+      <DependentUpon>shipping.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="shipping.aspx.designer.cs">
+      <DependentUpon>shipping.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="shippingadmin_datewise.aspx.cs">
+      <DependentUpon>shippingadmin_datewise.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="shippingadmin_datewise.aspx.designer.cs">
+      <DependentUpon>shippingadmin_datewise.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Size.aspx.cs">
+      <DependentUpon>Size.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Size.aspx.designer.cs">
+      <DependentUpon>Size.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="subcat2.aspx.cs">
+      <DependentUpon>subcat2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="subcat2.aspx.designer.cs">
+      <DependentUpon>subcat2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="subcategory1.aspx.cs">
+      <DependentUpon>subcategory1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="subcategory1.aspx.designer.cs">
+      <DependentUpon>subcategory1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="delivery.aspx.cs">
+      <DependentUpon>delivery.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="delivery.aspx.designer.cs">
+      <DependentUpon>delivery.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="vieworder.aspx.cs">
+      <DependentUpon>vieworder.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="vieworder.aspx.designer.cs">
+      <DependentUpon>vieworder.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>50008</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:50008/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
